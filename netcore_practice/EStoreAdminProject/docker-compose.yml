@@ -1,0 +1,6 @@
+services:
+  estoreadminsetup:
+    image: ${DOCKER_REGISTRY-}estoreadminsetup
+    build:
+      context: .
+      dockerfile: EStoreAdmin\EStoreAdminSetup\Dockerfile

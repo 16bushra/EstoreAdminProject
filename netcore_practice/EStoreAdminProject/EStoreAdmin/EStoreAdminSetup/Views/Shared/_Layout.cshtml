@@ -1,0 +1,114 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@using Microsoft.AspNetCore.Identity;
+@using CatalogModel.Models;
+@inject SignInManager<ApplicationModel> signInManager;
+@inject UserManager<ApplicationModel> userManager;
+
+
+@{
+    var currentController = ViewContext.RouteData.Values["controller"]?.ToString();
+}
+
+<!DOCTYPE html>
+
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/bootstrap/css/bootstrap.css" rel="stylesheet" />
+
+</head>
+<body>
+    <div class="container">
+        <div class="row mt-3">
+
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+                <div class="container-fluid flex-column">
+
+                    <div class="w-100 text-center">
+                        <img src="~/images/Logo/E_store.jpg" width="100" height="50" />
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse w-100" id="navbarNav">
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "Product" ? "active" : "")" asp-controller="Product" asp-action="ListProducts">Products</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "Type" ? "active" : "")" asp-controller="Type" asp-action="ListType">Types</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link @(currentController == "Brand" ? "active" : "")" asp-controller="Brand" asp-action="ListBrand">Brands</a>
+                            </li>
+                        </ul>
+
+                        @if (signInManager.IsSignedIn(User))
+                        {
+                            <div style="margin-left:auto;">
+                                <div class="h3 text-bg-dark">
+                                    @User.Identity?.Name
+                                </div>
+                            </div>
+
+                            <div style="margin-left:auto;">
+                                <a class="btn btn-outline-primary" asp-action="LogOut" asp-controller="Account">
+                                    Logout
+                                </a>
+                            </div>
+                        }
+
+                        else
+                        {
+                            <div style="margin-left:auto;">
+                                @* <a class="btn btn-outline-primary me-2" asp-controller="Account" asp-action="Register">
+                                    LogIn
+                                </a> *@
+                                <a class="btn btn-outline-primary me-2" asp-controller="Account" asp-action="Login">
+                                    LogIn
+                                </a>
+                                <a class="btn btn-outline-primary" asp-controller="Account" asp-action="Register">
+                                    Register
+                                </a>
+                            </div>
+                        }
+
+                        
+                    </div>
+                    @* <div class="collapse navbar-collapse w-100" id="navbarNav">
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item active">
+                                <a class="nav-link active" asp-controller="Product" asp-action="ListProducts">Products</a>
+                            </li>
+                            <li class="nav-item active">
+                                <a class="nav-link active" asp-controller="Type" asp-action="ListType">Types</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Brand" asp-action="ListBrand">Brands</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <a class="btn btn-outline-primary" asp-controller="Account" asp-action="Register">
+                            Register
+                        </a>
+                    </div> *@
+                </div>
+            </nav>
+
+            
+        </div>
+        <div>
+            @RenderBody()
+        </div>
+    </div>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+﻿@using CatalogModel;
+@using CatalogModel.Models.ProductModels
+@model IEnumerable<ProductListModel>;
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+    img{
+
+        width:100px;
+        height:100px;
+    }
+</style>
+<div class="row">
+    <div class="h1 text-center">
+        List Of Products
+    </div>
+    <div class="row mt-3 mb-3">
+        <a asp-action="CreateProduct" asp-controller="Product">
+            <button class="btn btn-primary">
+                Create Product
+            </button>
+        </a>
+        @* <a href="/CreateProduct" class="btn btn-primary">
+            <button class="btn btn-primary">Create Product</button>
+        </a> *@
+    </div>
+    <div class="row">
+        <table class="table table-primary">
+            <thead>
+                <tr>
+                    <th>Product Id</th>
+                    <th> Product Name</th>
+                    <th>Product Description</th>
+                    <th>Brand Name</th>
+                    <th>TypeName</th>
+                    <th>Product Image</th>
+                    <th>Product Cost</th>
+                    <th>Product Total Cost</th>
+                    <th>Edit</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Count() == 0)
+                {
+                    <tr>
+                        <td colspan="10">
+                            <div class="h3 text-center">
+                                Product data is Empty
+                            </div>
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var product in Model)
+                    {
+                        <tr>
+                            <td>@product.Id</td>
+                            <td>@product.ProductName</td>
+                            <td>@product.ProductDescription</td>
+                            <td>@product.BrandName</td>
+                            <td>@product.TypeName</td>
+                            <td>
+                                <img src="~/Products/@product.ImageFilePath"/>
+                            </td>
+                            <td>@product.ProductCost</td>
+                            <td>@product.ProductTotalCost</td>
+                            @* <td>
+                                <a asp-action="Edit" asp-controller="Product" asp-route-id="@product.Id" class="btn btn-warning">Edit</a>
+                            </td> *@
+                            <td>
+                                <a asp-action="EditProduct" asp-controller="Product" asp-route-id="@product.Id" class="btn btn-warning">Edit</a>
+                            </td>
+                            <td>
+                                <a asp-action="DeleteProduct" asp-controller="Product" asp-route-id="@product.Id" class="btn btn-danger">Delete</a>
+                            </td>
+                        </tr>
+                    }
+                }
+
+            </tbody>
+        </table>
+    </div>
+</div>
+
+ 

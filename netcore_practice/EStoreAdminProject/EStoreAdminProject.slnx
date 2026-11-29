@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/EStoreAdmin/">
+    <Project Path="CatalogModel/CatalogModel.csproj" />
+    <Project Path="CatalogRepository/CatalogRepository.csproj" Id="8c87ad40-f2d2-43db-9aba-5252d12beb4a" />
+    <Project Path="CatalogService/CatalogService.csproj" Id="ddced4f6-264e-491a-a3a8-22778773ad45" />
+    <Project Path="EStoreAdmin/EStoreAdminSetup/EStoreAdminSetup.csproj" />
+  </Folder>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/APIGateway/" />
+  <Folder Name="/Services/Basket/" />
+  <Folder Name="/Services/Catalog/">
+    <Project Path="Services/Catalog/Catalog.API/Catalog.API.csproj" Id="e2dc6359-53b1-4b6d-b7b7-aaae9a113830" />
+    <Project Path="Services/Catalog/Catalog.Application/Catalog.Application.csproj" Id="b9d92532-187b-41cc-a9dd-9c46bf13861c" />
+    <Project Path="Services/Catalog/Catalog.Core/Catalog.Core.csproj" Id="76ae2893-7bf6-47d9-96cf-7ec8b48a25b9" />
+    <Project Path="Services/Catalog/Catalog.Infrastructure/Catalog.Infrastructure.csproj" Id="b03d6da9-106c-4eca-aa21-a8e80dc05e2f" />
+  </Folder>
+  <Folder Name="/Services/Discount/" />
+  <Folder Name="/Services/Order/" />
+</Solution>

@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|c:\\users\\mw. bushra farheena\\netcore_practice\\netcore_practice\\netcore_practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|solutionrelative:netcore_practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|c:\\users\\mw. bushra farheena\\netcore_practice\\netcore_practice\\netcore_practice\\middlewares\\mythirdmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|solutionrelative:netcore_practice\\middlewares\\mythirdmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|c:\\users\\mw. bushra farheena\\netcore_practice\\netcore_practice\\netcore_practice\\middlewares\\mysecondmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|solutionrelative:netcore_practice\\middlewares\\mysecondmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|c:\\users\\mw. bushra farheena\\netcore_practice\\netcore_practice\\netcore_practice\\middlewares\\myfirstmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|solutionrelative:netcore_practice\\middlewares\\myfirstmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|c:\\users\\mw. bushra farheena\\netcore_practice\\netcore_practice\\netcore_practice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7AF7F860-58B0-986D-8F85-4C7A71BF2A47}|netcore_practice\\netcore_practice.csproj|solutionrelative:netcore_practice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyThirdMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Middlewares\\MyThirdMiddleware.cs",
+              "RelativeDocumentMoniker": "netcore_practice\\Middlewares\\MyThirdMiddleware.cs",
+              "ToolTip": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Middlewares\\MyThirdMiddleware.cs",
+              "RelativeToolTip": "netcore_practice\\Middlewares\\MyThirdMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T06:22:40.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MySecondMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Middlewares\\MySecondMiddleware.cs",
+              "RelativeDocumentMoniker": "netcore_practice\\Middlewares\\MySecondMiddleware.cs",
+              "ToolTip": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Middlewares\\MySecondMiddleware.cs",
+              "RelativeToolTip": "netcore_practice\\Middlewares\\MySecondMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T05:55:27.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyFirstMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Middlewares\\MyFirstMiddleware.cs",
+              "RelativeDocumentMoniker": "netcore_practice\\Middlewares\\MyFirstMiddleware.cs",
+              "ToolTip": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Middlewares\\MyFirstMiddleware.cs",
+              "RelativeToolTip": "netcore_practice\\Middlewares\\MyFirstMiddleware.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T05:19:42.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Program.cs",
+              "RelativeDocumentMoniker": "netcore_practice\\Program.cs",
+              "ToolTip": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Program.cs",
+              "RelativeToolTip": "netcore_practice\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T15:06:41.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "netcore_practice\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\MW. Bushra Farheena\\netcore_practice\\netcore_practice\\netcore_practice\\Properties\\launchSettings.json",
+              "RelativeToolTip": "netcore_practice\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-16T15:06:25.811Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

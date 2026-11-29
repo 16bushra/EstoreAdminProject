@@ -1,0 +1,70 @@
+﻿@using CatalogModel.Models.LoginModels
+@model LoginModels;
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+    //Layout = "~/Views/Shared/_Layout.cshtml";
+    Layout = null;
+}
+
+<html>
+<head>
+    <link href="~/bootstrap/css/bootstrap.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="container mx-auto">
+        <div class="row mx-auto mt-5">
+            <div class="col-lg-8 mx-auto rounded border p-3">
+                <div class="h1 text-center">
+                    Login
+                </div>
+                <hr />
+                
+
+                <div asp-validation-summary="ModelOnly" class="text-danger">
+                </div>
+
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success">@TempData["Success"]</div>
+                }
+                <form method="post" enctype="multipart/form-data" asp-action="LoginIn" asp-controller="Account">
+
+                    <div class="row mt-3">
+                        <div class="col-lg-3 col-md-3 col-sm-3">
+                            <label asp-for="EmailId" class="form-label col-sm-3">User Name</label>
+                        </div>
+                        <div class="col-sm-6 col-lg-6 col-md-6">
+                            <input type="text" asp-for="EmailId" class="form-control" />
+                            <span asp-validation-for="EmailId" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="col-lg-3 col-md-3 col-sm-3">
+                            <label asp-for="Password" class="form-label">Password</label>
+                        </div>
+                        <div class="col-sm-6 col-lg-6 col-md-6">
+                            <input type="password" asp-for="Password" class="form-control" />
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                        </div>
+                    </div>
+
+            
+                    <div class="row mt-3">
+                        <div class="col-sm-6 col-lg-6 col-md-6 offset-lg-3 offset-md-3 offset-sm-3">
+                            <a class="btn btn-outline-secondary" asp-action="Login" asp-controller="Account">
+                                Cancel
+                            </a>
+                            <button class="btn btn-outline-primary" type="submit" asp-controller="Account" asp-action="LoginIn">
+                                Login
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
