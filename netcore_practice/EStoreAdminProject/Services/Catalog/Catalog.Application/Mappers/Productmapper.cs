@@ -1,7 +1,6 @@
 ﻿using Catalog.Application.DTOs.ProductDTOs;
 using Catalog.Application.DTOs.TypeDTOs;
 using Catalog.Core.Models;
-using CatalogModel.Models.TypeModels;
 using System;
 using System.Collections.Generic;
 using System.Text;

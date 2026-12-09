@@ -42,8 +42,9 @@ namespace EStoreAdminSetup.Controllers
 
             this._typeService.CreateType(createTypeModel);
 
-            return RedirectToAction("Index");
+            return RedirectToAction("ListType");
         }
+
         [HttpGet]
         [Route("DeleteType/{id:Guid}")]
         public IActionResult DeleteType(Guid id)
@@ -55,7 +56,7 @@ namespace EStoreAdminSetup.Controllers
             this._typeService.DeleteType(id);
 
             // Implementation for deleting a type
-            return RedirectToAction("Index");
+            return RedirectToAction("ListType");
         }
 
         [HttpGet]
@@ -79,19 +80,19 @@ namespace EStoreAdminSetup.Controllers
         [Route("UpdateType")]
         public IActionResult UpdateType(UpdateTypeModel updateTypeModel)
         {
-            if(!ModelState.IsValid)
+            if (!ModelState.IsValid)
             {
-                return View(updateTypeModel);
+                return View("EditType", updateTypeModel);
             }
             if (updateTypeModel.Id == Guid.Empty)
             {
                 throw new ArgumentException("ID cannot be empty");
             }
-            
+
             // Call the service to update the type
             this._typeService.UpdateType(updateTypeModel);
 
-            return RedirectToAction("Index");
+            return RedirectToAction("ListType");
         }
     }
 }

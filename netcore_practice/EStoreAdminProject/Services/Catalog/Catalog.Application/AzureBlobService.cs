@@ -1,10 +1,11 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿
 using Azure.Storage.Blobs;
 using Microsoft.Extensions.Configuration;
 using System;
 using System.Collections.Generic;
 using System.Text;
 using Azure.Storage.Blobs.Models;
+using Microsoft.AspNetCore.Http;
 
 namespace Catalog.Application
 {
