@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "+zFmHo848cs=",
+  "dgSpecHash": "loMdlbrq/yQ=",
   "success": true,
   "projectFilePath": "C:\\Users\\MW. Bushra Farheena\\source\\repos\\EstoreAdminProject\\netcore_practice\\EStoreAdminProject\\Services\\Catalog\\Catalog.APIUser\\Catalog.APIUser.csproj",
   "expectedPackageFiles": [
@@ -51,6 +51,7 @@
     "C:\\Users\\MW. Bushra Farheena\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.14.0\\microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
     "C:\\Users\\MW. Bushra Farheena\\.nuget\\packages\\microsoft.openapi\\1.6.23\\microsoft.openapi.1.6.23.nupkg.sha512",
     "C:\\Users\\MW. Bushra Farheena\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\MW. Bushra Farheena\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
     "C:\\Users\\MW. Bushra Farheena\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
     "C:\\Users\\MW. Bushra Farheena\\.nuget\\packages\\mono.texttemplating\\2.2.1\\mono.texttemplating.2.2.1.nupkg.sha512",
     "C:\\Users\\MW. Bushra Farheena\\.nuget\\packages\\swashbuckle.aspnetcore\\8.1.4\\swashbuckle.aspnetcore.8.1.4.nupkg.sha512",

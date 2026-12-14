@@ -1,0 +1,12 @@
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\bin\Debug\net9.0\Basket.Core.deps.json
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\bin\Debug\net9.0\Basket.Core.dll
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\bin\Debug\net9.0\Basket.Core.pdb
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\Basket.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\Basket.Core.AssemblyInfoInputs.cache
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\Basket.Core.AssemblyInfo.cs
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\Basket.Core.csproj.CoreCompileInputs.cache
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\Basket.Core.sourcelink.json
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\Basket.Core.dll
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\refint\Basket.Core.dll
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\Basket.Core.pdb
+C:\Users\MW. Bushra Farheena\source\repos\EstoreAdminProject\netcore_practice\EStoreAdminProject\Services\Basket\Basket.Core\obj\Debug\net9.0\ref\Basket.Core.dll

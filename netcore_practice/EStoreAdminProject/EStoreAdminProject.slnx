@@ -6,6 +6,12 @@
     <Project Path="EStoreAdmin/EStoreAdminSetup/EStoreAdminSetup.csproj" />
   </Folder>
   <Folder Name="/Services/" />
+  <Folder Name="/Services/Basket/">
+    <Project Path="Services/Basket/Basket.API/Basket.API.csproj" Id="6cdcc54d-95af-4e5f-9364-1b22c24a43c9" />
+    <Project Path="Services/Basket/Basket.Application/Basket.Application.csproj" Id="2f9c7685-7216-4c85-af98-633717ba95bd" />
+    <Project Path="Services/Basket/Basket.Core/Basket.Core.csproj" Id="505038cf-c726-4367-b995-1fac4ecba659" />
+    <Project Path="Services/Basket/Basket.Infrastructure/Basket.Infrastructure.csproj" Id="ec5b4f76-22b2-4967-a422-2f7275e2e914" />
+  </Folder>
   <Folder Name="/Services/Catalog/">
     <Project Path="Services/Catalog/Catalog.APIUser/Catalog.APIUser.csproj" Id="705371af-2f4f-4994-b93b-3e446ad40b02" />
     <Project Path="Services/Catalog/Catalog.Application/Catalog.Application.csproj" Id="bb46408f-55d2-40d2-87bd-f2c12332f9a5" />

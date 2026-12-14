@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EStoreAdminSetup")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+198db77bbfe53041b2009bdb2ef5b5dd27f463f1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5940b88dd37d5853adf5bd37190790fd86d2cac")]
 [assembly: System.Reflection.AssemblyProductAttribute("EStoreAdminSetup")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EStoreAdminSetup")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
